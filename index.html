@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YourBrand — Modern Starter</title>
+  <meta name="description" content="A sleek, responsive one-page website starter for businesses, portfolios, and products." />
+  <meta property="og:title" content="YourBrand — Modern Starter" />
+  <meta property="og:description" content="A sleek, responsive one-page website starter." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="YourBrand home">W&S<span class="accent">.</span></a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+          <span class="nav__burger" aria-hidden="true"></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul id="nav-menu" class="nav__menu">
+          <li><a href="#home">Home</a>HELLO WORLD</li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="btn btn--small">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" aria-pressed="false" title="Toggle dark mode">
+        <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
+        <span class="sr-only">Toggle theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="section hero">
+      <div class="container grid grid--2">
+        <div class="hero__content reveal">
+          <h1>Build a beautiful web presence.HELLO WALEED</h1>
+          <p class="lead">
+            A minimal, fast, and accessible starter you can customize in minutes. No frameworks needed.
+          </p>
+          <div class="actions">
+            <a href="#contact" class="btn">Get started</a>
+            <a href="#projects" class="btn btn--ghost">See projects</a>
+          </div>
+          <ul class="hero__badges" role="list">
+            <li>⚡ Fast</li>
+            <li>🛡️ Accessible</li>
+            <li>🌓 Dark mode</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <!-- Decorative SVG blob -->
+          <svg class="blob" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(300,300)">
+              <path d="M120,-170C159,-143,196,-119,209,-84C223,-48,213,-2,197,40C181,83,160,121,128,151C96,181,54,204,12,206C-31,207,-62,187,-106,172C-150,158,-206,148,-224,116C-242,84,-223,30,-206,-20C-188,-70,-171,-116,-141,-151C-111,-186,-69,-210,-26,-213C17,-216,34,-197,65,-189C96,-181,140,-184,120,-170Z"/>
+            </g>
+          </svg>
+          <div class="device-card">
+            <div class="device-header">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="device-body">
+              <div class="device-line"></div>
+              <div class="device-line"></div>
+              <div class="device-line long"></div>
+              <div class="device-cta"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2>Everything you need</h2>
+          <p>Well-structured, extensible, and production-ready components.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">🎯</div>
+            <h3>Purposeful design</h3>
+            <p>Clean layout, smart spacing, and typography defaults that just work.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">📱</div>
+            <h3>Responsive by default</h3>
+            <p>Looks great on phones, tablets, and desktops with no extra effort.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">🔒</div>
+            <h3>Accessibility first</h3>
+            <p>Semantic HTML, proper contrast, focus styles, and ARIA where needed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2>Recent projects</h2>
+          <p>Swap these placeholders with your real work.</p>
+        </header>
+
+        <div class="projects grid grid--3">
+          <figure class="project reveal">
+            <div class="project__thumb" role="img" aria-label="Minimal dashboard UI preview"></div>
+            <figcaption>
+              <h3>Dashboard UI</h3>
+              <p>Analytics at a glance with a clean, modern interface.</p>
+              <a class="project__link" href="#" aria-label="Open Dashboard UI">Open →</a>
+            </figcaption>
+          </figure>
+
+          <figure class="project reveal">
+            <div class="project__thumb" role="img" aria-label="E-commerce product page preview"></div>
+            <figcaption>
+              <h3>E-commerce</h3>
+              <p>Fast product pages with smooth interactions.</p>
+              <a class="project__link" href="#" aria-label="Open E-commerce">Open →</a>
+            </figcaption>
+          </figure>
+
+          <figure class="project reveal">
+            <div class="project__thumb" role="img" aria-label="Portfolio website preview"></div>
+            <figcaption>
+              <h3>Portfolio</h3>
+              <p>Showcase your work with tasteful animations.</p>
+              <a class="project__link" href="#" aria-label="Open Portfolio">Open →</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container grid grid--2">
+        <div class="reveal">
+          <h2>About us</h2>
+          <p>
+            We craft performant, elegant web experiences. This starter is built with plain HTML, CSS, and JS —
+            lightweight, dependency-free, and easy to extend.
+          </p>
+          <ul class="checklist" role="list">
+            <li>Semantic structure</li>
+            <li>Type scale with <code>clamp()</code></li>
+            <li>CSS variables & dark mode</li>
+            <li>Zero framework lock-in</li>
+          </ul>
+        </div>
+        <div class="about__card reveal" aria-label="Quick stats">
+          <div class="stat"><strong>100ms</strong><span>First interaction</span></div>
+          <div class="stat"><strong>99+</strong><span>Projects shipped</span></div>
+          <div class="stat"><strong>24/7</strong><span>Support</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2>Contact</h2>
+          <p>Drop us a line — we’ll get back soon.</p>
+        </header>
+
+        <form class="form reveal" id="contact-form" action="#" method="post" novalidate>
+          <div class="form__row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+            <small class="error" id="name-error"></small>
+          </div>
+
+          <div class="form__row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <small class="error" id="email-error"></small>
+          </div>
+
+          <div class="form__row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <small class="error" id="message-error"></small>
+          </div>
+
+          <button class="btn" type="submit">Send message</button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> YourBrand. All rights reserved.</p>
+      <ul class="social" role="list" aria-label="Social links">
+        <li><a href="#" aria-label="Twitter">Twitter</a></li>
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="GitHub">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Screen-reader only utility -->
+  <span class="sr-only" id="sr-live" role="status" aria-live="polite"></span>
+</body>
+</html>
